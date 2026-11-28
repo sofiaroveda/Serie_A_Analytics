@@ -9773,6 +9773,172 @@
   "scorers": null,
   "report": "Frosinone thrashed Parma 3–0. It went to form: our model made Frosinone favourites at 55%."
  },
+ "2026-11-28_Torino_Lazio": {
+  "h2h": [
+   {
+    "date": "2026-03-01",
+    "home_team": "Torino",
+    "away_team": "Lazio",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-10-04",
+    "home_team": "Lazio",
+    "away_team": "Torino",
+    "home_goals": 3,
+    "away_goals": 3
+   },
+   {
+    "date": "2025-03-31",
+    "home_team": "Lazio",
+    "away_team": "Torino",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2024-09-29",
+    "home_team": "Torino",
+    "away_team": "Lazio",
+    "home_goals": 2,
+    "away_goals": 3
+   },
+   {
+    "date": "2024-02-22",
+    "home_team": "Torino",
+    "away_team": "Lazio",
+    "home_goals": 0,
+    "away_goals": 2
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 4.34,
+    "away": 4.21,
+    "line": 9.5,
+    "p_over": 0.3572
+   },
+   "yellow_cards": {
+    "home": 2.32,
+    "away": 1.9,
+    "line": 4.5,
+    "p_over": 0.414
+   },
+   "shots": {
+    "home": 11.72,
+    "away": 12.26,
+    "line": 24.5,
+    "p_over": 0.4443
+   },
+   "shots_on_target": {
+    "home": 3.67,
+    "away": 4.4,
+    "line": 8.5,
+    "p_over": 0.4168
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Lazio edged past Torino 2–1 away from home. It went to form: our model made Lazio favourites at 50%."
+ },
+ "2026-11-28_Inter_Genoa": {
+  "h2h": [
+   {
+    "date": "2026-02-28",
+    "home_team": "Inter",
+    "away_team": "Genoa",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-12-14",
+    "home_team": "Genoa",
+    "away_team": "Inter",
+    "home_goals": 1,
+    "away_goals": 2
+   },
+   {
+    "date": "2025-02-22",
+    "home_team": "Inter",
+    "away_team": "Genoa",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-08-17",
+    "home_team": "Genoa",
+    "away_team": "Inter",
+    "home_goals": 2,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-03-04",
+    "home_team": "Inter",
+    "away_team": "Genoa",
+    "home_goals": 2,
+    "away_goals": 1
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 7.28,
+    "away": 2.6,
+    "line": 9.5,
+    "p_over": 0.519
+   },
+   "yellow_cards": {
+    "home": 1.69,
+    "away": 1.67,
+    "line": 4.5,
+    "p_over": 0.2484
+   },
+   "shots": {
+    "home": 20.87,
+    "away": 8.04,
+    "line": 24.5,
+    "p_over": 0.7612
+   },
+   "shots_on_target": {
+    "home": 6.34,
+    "away": 2.55,
+    "line": 8.5,
+    "p_over": 0.5231
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Inter thrashed Genoa 4–0. It went to form: our model made Inter favourites at 70%."
+ },
  "2026-11-29_Cagliari_Milan": {
   "h2h": [
    {
@@ -9893,71 +10059,6 @@
     "away": 3.82,
     "line": 8.5,
     "p_over": 0.383
-   }
-  }
- },
- "2026-11-29_Inter_Genoa": {
-  "h2h": [
-   {
-    "date": "2026-02-28",
-    "home_team": "Inter",
-    "away_team": "Genoa",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-12-14",
-    "home_team": "Genoa",
-    "away_team": "Inter",
-    "home_goals": 1,
-    "away_goals": 2
-   },
-   {
-    "date": "2025-02-22",
-    "home_team": "Inter",
-    "away_team": "Genoa",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-08-17",
-    "home_team": "Genoa",
-    "away_team": "Inter",
-    "home_goals": 2,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-03-04",
-    "home_team": "Inter",
-    "away_team": "Genoa",
-    "home_goals": 2,
-    "away_goals": 1
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 7.28,
-    "away": 2.6,
-    "line": 9.5,
-    "p_over": 0.519
-   },
-   "yellow_cards": {
-    "home": 1.69,
-    "away": 1.67,
-    "line": 4.5,
-    "p_over": 0.2484
-   },
-   "shots": {
-    "home": 20.87,
-    "away": 8.04,
-    "line": 24.5,
-    "p_over": 0.7613
-   },
-   "shots_on_target": {
-    "home": 6.34,
-    "away": 2.55,
-    "line": 8.5,
-    "p_over": 0.523
    }
   }
  },
@@ -10153,71 +10254,6 @@
     "away": 5.67,
     "line": 8.5,
     "p_over": 0.5343
-   }
-  }
- },
- "2026-11-29_Torino_Lazio": {
-  "h2h": [
-   {
-    "date": "2026-03-01",
-    "home_team": "Torino",
-    "away_team": "Lazio",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-10-04",
-    "home_team": "Lazio",
-    "away_team": "Torino",
-    "home_goals": 3,
-    "away_goals": 3
-   },
-   {
-    "date": "2025-03-31",
-    "home_team": "Lazio",
-    "away_team": "Torino",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2024-09-29",
-    "home_team": "Torino",
-    "away_team": "Lazio",
-    "home_goals": 2,
-    "away_goals": 3
-   },
-   {
-    "date": "2024-02-22",
-    "home_team": "Torino",
-    "away_team": "Lazio",
-    "home_goals": 0,
-    "away_goals": 2
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 4.34,
-    "away": 4.21,
-    "line": 9.5,
-    "p_over": 0.3572
-   },
-   "yellow_cards": {
-    "home": 2.32,
-    "away": 1.9,
-    "line": 4.5,
-    "p_over": 0.414
-   },
-   "shots": {
-    "home": 11.72,
-    "away": 12.26,
-    "line": 24.5,
-    "p_over": 0.4444
-   },
-   "shots_on_target": {
-    "home": 3.67,
-    "away": 4.4,
-    "line": 8.5,
-    "p_over": 0.4168
    }
   }
  },
@@ -20555,6 +20591,13 @@
  "2027-04-04_Genoa_Inter": {
   "h2h": [
    {
+    "date": "2026-11-28",
+    "home_team": "Inter",
+    "away_team": "Genoa",
+    "home_goals": 4,
+    "away_goals": 0
+   },
+   {
     "date": "2026-02-28",
     "home_team": "Inter",
     "away_team": "Genoa",
@@ -20581,13 +20624,6 @@
     "away_team": "Inter",
     "home_goals": 2,
     "away_goals": 2
-   },
-   {
-    "date": "2024-03-04",
-    "home_team": "Inter",
-    "away_team": "Genoa",
-    "home_goals": 2,
-    "away_goals": 1
    }
   ],
   "stat_predictions": {
@@ -21379,6 +21415,13 @@
  "2027-04-11_Lazio_Torino": {
   "h2h": [
    {
+    "date": "2026-11-28",
+    "home_team": "Torino",
+    "away_team": "Lazio",
+    "home_goals": 1,
+    "away_goals": 2
+   },
+   {
     "date": "2026-03-01",
     "home_team": "Torino",
     "away_team": "Lazio",
@@ -21405,13 +21448,6 @@
     "away_team": "Lazio",
     "home_goals": 2,
     "away_goals": 3
-   },
-   {
-    "date": "2024-02-22",
-    "home_team": "Torino",
-    "away_team": "Lazio",
-    "home_goals": 0,
-    "away_goals": 2
    }
   ],
   "stat_predictions": {

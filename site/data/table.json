@@ -2,17 +2,29 @@
  {
   "position": 1,
   "team": "Lazio",
-  "played": 12,
-  "won": 10,
+  "played": 13,
+  "won": 11,
   "drawn": 2,
   "lost": 0,
-  "goals_for": 28,
-  "goals_against": 9,
+  "goals_for": 30,
+  "goals_against": 10,
+  "goal_diff": 20,
+  "points": 35
+ },
+ {
+  "position": 2,
+  "team": "Inter",
+  "played": 13,
+  "won": 10,
+  "drawn": 2,
+  "lost": 1,
+  "goals_for": 36,
+  "goals_against": 17,
   "goal_diff": 19,
   "points": 32
  },
  {
-  "position": 2,
+  "position": 3,
   "team": "Roma",
   "played": 12,
   "won": 9,
@@ -22,18 +34,6 @@
   "goals_against": 11,
   "goal_diff": 25,
   "points": 30
- },
- {
-  "position": 3,
-  "team": "Inter",
-  "played": 12,
-  "won": 9,
-  "drawn": 2,
-  "lost": 1,
-  "goals_for": 32,
-  "goals_against": 17,
-  "goal_diff": 15,
-  "points": 29
  },
  {
   "position": 4,
@@ -110,13 +110,13 @@
  {
   "position": 10,
   "team": "Genoa",
-  "played": 12,
+  "played": 13,
   "won": 5,
   "drawn": 1,
-  "lost": 6,
+  "lost": 7,
   "goals_for": 13,
-  "goals_against": 16,
-  "goal_diff": -3,
+  "goals_against": 20,
+  "goal_diff": -7,
   "points": 16
  },
  {
@@ -146,13 +146,13 @@
  {
   "position": 13,
   "team": "Torino",
-  "played": 12,
+  "played": 13,
   "won": 4,
   "drawn": 2,
-  "lost": 6,
-  "goals_for": 15,
-  "goals_against": 18,
-  "goal_diff": -3,
+  "lost": 7,
+  "goals_for": 16,
+  "goals_against": 20,
+  "goal_diff": -4,
   "points": 14
  },
  {
