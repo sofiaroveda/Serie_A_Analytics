@@ -9709,7 +9709,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Venezia and Bologna played out a goalless draw. Bologna were favourites (58%) but couldn't find a winner."
+  "report": "Venezia and Bologna played out a goalless draw. Bologna were favourites (58%) but couldn't find a winner. After the round, Venezia's relegation chance went from 82% to 79%."
  },
  "2026-11-28_Frosinone_Parma": {
   "h2h": [
@@ -9771,7 +9771,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Frosinone thrashed Parma 3–0. It went to form: our model made Frosinone favourites at 55%."
+  "report": "Frosinone thrashed Parma 3–0. It went to form: our model made Frosinone favourites at 55%. After the round, Parma's relegation chance went from 38% to 48%."
  },
  "2026-11-28_Torino_Lazio": {
   "h2h": [
@@ -9854,7 +9854,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Lazio edged past Torino 2–1 away from home. It went to form: our model made Lazio favourites at 50%."
+  "report": "Lazio edged past Torino 2–1 away from home. It went to form: our model made Lazio favourites at 50%. After the round, Lazio's title chance went from 8% to 7%."
  },
  "2026-11-28_Inter_Genoa": {
   "h2h": [
@@ -9937,7 +9937,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Inter thrashed Genoa 4–0. It went to form: our model made Inter favourites at 70%."
+  "report": "Inter thrashed Genoa 4–0. It went to form: our model made Inter favourites at 70%. After the round, Inter's title chance went from 47% to 48%."
  },
  "2026-11-29_Udinese_Fiorentina": {
   "h2h": [
@@ -10020,7 +10020,7 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Udinese edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (39%)."
+  "report": "Udinese edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (39%). After the round, Udinese's relegation chance went from 39% to 27%, and Fiorentina's from 10% to 13%."
  },
  "2026-11-29_Sassuolo_Napoli": {
   "h2h": [
@@ -10103,7 +10103,166 @@
    "away_xg": null
   },
   "scorers": null,
-  "report": "Sassuolo and Napoli played out a goalless draw. Napoli were favourites (57%) but couldn't find a winner."
+  "report": "Sassuolo and Napoli played out a goalless draw. Napoli were favourites (57%) but couldn't find a winner. After the round, Sassuolo's relegation chance went from 28% to 25%, and Napoli's top-4 chance from 15% to 10%."
+ },
+ "2026-11-29_Roma_Monza": {
+  "h2h": [
+   {
+    "date": "2025-02-24",
+    "home_team": "Roma",
+    "away_team": "Monza",
+    "home_goals": 4,
+    "away_goals": 0
+   },
+   {
+    "date": "2024-10-06",
+    "home_team": "Monza",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 1
+   },
+   {
+    "date": "2024-03-02",
+    "home_team": "Monza",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 4
+   },
+   {
+    "date": "2023-10-22",
+    "home_team": "Roma",
+    "away_team": "Monza",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
+    "date": "2023-05-03",
+    "home_team": "Monza",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 1
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 5.85,
+    "away": 2.92,
+    "line": 9.5,
+    "p_over": 0.3839
+   },
+   "yellow_cards": {
+    "home": 1.71,
+    "away": 2.51,
+    "line": 4.5,
+    "p_over": 0.414
+   },
+   "shots": {
+    "home": 18.4,
+    "away": 9.56,
+    "line": 24.5,
+    "p_over": 0.7111
+   },
+   "shots_on_target": {
+    "home": 6.86,
+    "away": 3.48,
+    "line": 8.5,
+    "p_over": 0.6857
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Roma thrashed Monza 4–0. It went to form: our model made Roma favourites at 79%. After the round, Roma's title chance went from 34% to 33%, and Monza's relegation chance from 40% to 47%."
+ },
+ "2026-11-29_Como_Juventus": {
+  "h2h": [
+   {
+    "date": "2026-02-21",
+    "home_team": "Juventus",
+    "away_team": "Como",
+    "home_goals": 0,
+    "away_goals": 2
+   },
+   {
+    "date": "2025-10-19",
+    "home_team": "Como",
+    "away_team": "Juventus",
+    "home_goals": 2,
+    "away_goals": 0
+   },
+   {
+    "date": "2025-02-07",
+    "home_team": "Como",
+    "away_team": "Juventus",
+    "home_goals": 1,
+    "away_goals": 2
+   },
+   {
+    "date": "2024-08-19",
+    "home_team": "Juventus",
+    "away_team": "Como",
+    "home_goals": 3,
+    "away_goals": 0
+   }
+  ],
+  "stat_predictions": {
+   "corners": {
+    "home": 4.81,
+    "away": 3.94,
+    "line": 9.5,
+    "p_over": 0.381
+   },
+   "yellow_cards": {
+    "home": 1.77,
+    "away": 1.94,
+    "line": 4.5,
+    "p_over": 0.3147
+   },
+   "shots": {
+    "home": 13.73,
+    "away": 11.16,
+    "line": 24.5,
+    "p_over": 0.5108
+   },
+   "shots_on_target": {
+    "home": 3.99,
+    "away": 3.82,
+    "line": 8.5,
+    "p_over": 0.383
+   }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Como thrashed Juventus 3–0. It went to form: our model made Como narrow favourites at 42%. After the round, Como's title chance went from 5% to 8%, and Juventus's top-4 chance from 19% to 10%."
  },
  "2026-11-29_Cagliari_Milan": {
   "h2h": [
@@ -10170,64 +10329,6 @@
    }
   }
  },
- "2026-11-29_Como_Juventus": {
-  "h2h": [
-   {
-    "date": "2026-02-21",
-    "home_team": "Juventus",
-    "away_team": "Como",
-    "home_goals": 0,
-    "away_goals": 2
-   },
-   {
-    "date": "2025-10-19",
-    "home_team": "Como",
-    "away_team": "Juventus",
-    "home_goals": 2,
-    "away_goals": 0
-   },
-   {
-    "date": "2025-02-07",
-    "home_team": "Como",
-    "away_team": "Juventus",
-    "home_goals": 1,
-    "away_goals": 2
-   },
-   {
-    "date": "2024-08-19",
-    "home_team": "Juventus",
-    "away_team": "Como",
-    "home_goals": 3,
-    "away_goals": 0
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 4.81,
-    "away": 3.94,
-    "line": 9.5,
-    "p_over": 0.381
-   },
-   "yellow_cards": {
-    "home": 1.77,
-    "away": 1.94,
-    "line": 4.5,
-    "p_over": 0.3147
-   },
-   "shots": {
-    "home": 13.73,
-    "away": 11.16,
-    "line": 24.5,
-    "p_over": 0.5108
-   },
-   "shots_on_target": {
-    "home": 3.99,
-    "away": 3.82,
-    "line": 8.5,
-    "p_over": 0.383
-   }
-  }
- },
  "2026-11-29_Lecce_Atalanta": {
   "h2h": [
    {
@@ -10290,71 +10391,6 @@
     "away": 5.1,
     "line": 8.5,
     "p_over": 0.5228
-   }
-  }
- },
- "2026-11-29_Roma_Monza": {
-  "h2h": [
-   {
-    "date": "2025-02-24",
-    "home_team": "Roma",
-    "away_team": "Monza",
-    "home_goals": 4,
-    "away_goals": 0
-   },
-   {
-    "date": "2024-10-06",
-    "home_team": "Monza",
-    "away_team": "Roma",
-    "home_goals": 1,
-    "away_goals": 1
-   },
-   {
-    "date": "2024-03-02",
-    "home_team": "Monza",
-    "away_team": "Roma",
-    "home_goals": 1,
-    "away_goals": 4
-   },
-   {
-    "date": "2023-10-22",
-    "home_team": "Roma",
-    "away_team": "Monza",
-    "home_goals": 1,
-    "away_goals": 0
-   },
-   {
-    "date": "2023-05-03",
-    "home_team": "Monza",
-    "away_team": "Roma",
-    "home_goals": 1,
-    "away_goals": 1
-   }
-  ],
-  "stat_predictions": {
-   "corners": {
-    "home": 5.85,
-    "away": 2.92,
-    "line": 9.5,
-    "p_over": 0.3839
-   },
-   "yellow_cards": {
-    "home": 1.71,
-    "away": 2.51,
-    "line": 4.5,
-    "p_over": 0.4139
-   },
-   "shots": {
-    "home": 18.4,
-    "away": 9.56,
-    "line": 24.5,
-    "p_over": 0.7111
-   },
-   "shots_on_target": {
-    "home": 6.86,
-    "away": 3.48,
-    "line": 8.5,
-    "p_over": 0.6856
    }
   }
  },
@@ -15690,6 +15726,13 @@
  "2027-01-31_Monza_Roma": {
   "h2h": [
    {
+    "date": "2026-11-29",
+    "home_team": "Roma",
+    "away_team": "Monza",
+    "home_goals": 4,
+    "away_goals": 0
+   },
+   {
     "date": "2025-02-24",
     "home_team": "Roma",
     "away_team": "Monza",
@@ -15716,13 +15759,6 @@
     "away_team": "Monza",
     "home_goals": 1,
     "away_goals": 0
-   },
-   {
-    "date": "2023-05-03",
-    "home_team": "Monza",
-    "away_team": "Roma",
-    "home_goals": 1,
-    "away_goals": 1
    }
   ],
   "stat_predictions": {
@@ -19983,6 +20019,13 @@
  },
  "2027-03-21_Juventus_Como": {
   "h2h": [
+   {
+    "date": "2026-11-29",
+    "home_team": "Como",
+    "away_team": "Juventus",
+    "home_goals": 3,
+    "away_goals": 0
+   },
    {
     "date": "2026-02-21",
     "home_team": "Juventus",
