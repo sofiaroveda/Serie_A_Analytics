@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Makes the page scale properly on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Upsets · Serie A Analytics</title>
+    <meta name="description" content="The Surprise Index: every Serie A result this season ranked by how unlikely our prediction made it." />
+    <!-- Browser-tab icon and link previews (WhatsApp, LinkedIn, iMessage, X...) -->
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Serie A Analytics" />
+    <meta property="og:title" content="Upsets · Serie A Analytics" />
+    <meta property="og:description" content="The Surprise Index: every Serie A result this season ranked by how unlikely our prediction made it." />
+    <meta property="og:url" content="https://sofiaroveda.github.io/Serie_A_Analytics/upsets.html" />
+    <meta property="og:image" content="https://sofiaroveda.github.io/Serie_A_Analytics/img/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Serie A Analytics: predictions for every Serie A match, tested against the betting market" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0c1210" />
+    <!-- Fonts: Barlow (text) and Barlow Condensed (headings), a sporty, scoreboard-like family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="./">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#ffffff" />
+            <polygon points="16,10 21.7,14.1 19.5,20.9 12.5,20.9 10.3,14.1" fill="#14171a" />
+            <path d="M16 10V2.5M21.7 14.1l7-2.3M19.5 20.9l4.3 6M12.5 20.9l-4.3 6M10.3 14.1l-7-2.3" stroke="#14171a" stroke-width="1.6" fill="none" />
+          </svg>
+          Serie A Analytics
+        </a>
+        <nav class="nav">
+          <a href="./">Matches</a>
+          <a href="table.html">Table</a>
+          <a href="market.html">Market</a>
+          <a href="upsets.html" aria-current="page">Upsets</a>
+          <a href="model.html">How it works</a>
+          <a href="lab.html">Data lab</a>
+          <a href="about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h1>Upsets</h1>
+        <p>The Surprise Index: every result this season, rated by how unlikely we thought it was before kick-off. "1 in 10" means we gave what happened a 10% chance.</p>
+      </div>
+    </section>
+
+    <main class="container">
+      <h2 class="section-kicker">This season</h2>
+      <div class="points" id="headlines"></div>
+
+      <h2>The biggest upsets</h2>
+      <div class="upset-list" id="ranking"></div>
+
+      <h2>Who surprises us most</h2>
+      <p class="muted small">Upsets are results we gave less than a 1-in-4 chance. "Pulled off" means the team got a result we didn't expect (a win, or a draw as the underdog); "suffered" means it happened to them. The last column is how likely, on average, we thought their results were: the lower it is, the harder the team is to predict.</p>
+      <div class="table-wrap">
+        <table class="board">
+          <thead>
+            <tr>
+              <th class="team">Team</th>
+              <th>Pulled off</th>
+              <th>Suffered</th>
+              <th>Predictable<span class="th-sub">avg chance of result</span></th>
+            </tr>
+          </thead>
+          <tbody id="team-body"></tbody>
+        </table>
+      </div>
+
+      <section class="upset-check" id="check"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container small muted">
+        Data: <a href="https://www.football-data.co.uk/">football-data.co.uk</a> and
+        <a href="https://github.com/openfootball/football.json">openfootball</a>.
+        Latest results: data provided by <a href="https://www.football-data.org/">football-data.org</a>.
+        An independent analysis project, not affiliated with Lega Serie A or any club. Not betting advice.
+        <span id="updated"></span>
+      </div>
+    </footer>
+    <script type="module" src="js/upsets.js"></script>
+  </body>
+</html>

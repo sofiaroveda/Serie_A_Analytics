@@ -30,6 +30,7 @@ It is an analysis project, not a betting product.
 | Match pages | A written report generated from the data, goals, stats (shots, xG, corners, cards), past meetings |
 | Table | Current standings, the predicted final table, and a **"what if?" simulator** that re-runs 10,000 seasons in the browser |
 | Market | Every team's title / top-4 / relegation chances tracked like share prices after each matchday |
+| Upsets | The Surprise Index: every result ranked by how unlikely our pre-match prediction made it ("1 in 10"), who pulls off and suffers upsets, and a check that upsets happen as often as our chances say |
 | Team pages | Price chart and biggest moves, form, ratings, next matches |
 | How it works | The methods in plain English, and how often each one is right |
 | Data lab | Our models side by side with the bookmakers, and the full backtest |

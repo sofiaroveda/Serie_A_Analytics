@@ -79,7 +79,7 @@ function renderTalkingPoints(matches, simulation) {
     const shock = best(withPrediction, (m) => -chanceOf(m));
     const text = chanceText(shock, RESULT_TO_OUTCOME[shock.result], chanceOf(shock));
     points.push(["⚡", "Biggest shock", `${shock.home_team} ${shock.home_goals}–${shock.away_goals} ${shock.away_team}`,
-      text[0].toUpperCase() + text.slice(1)]);
+      `${text[0].toUpperCase() + text.slice(1)}. See all upsets →`, "upsets.html"]);
   }
 
   // In form: longest current unbeaten run (then most wins in that run, then goal difference)
@@ -124,8 +124,9 @@ function renderTalkingPoints(matches, simulation) {
 
   section.append(el("h2", "section-kicker", "The story so far"));
   const grid = el("div", "points");
-  for (const [icon, kicker, headline, detail] of points) {
-    const card = el("article", "point");
+  for (const [icon, kicker, headline, detail, href] of points) {
+    // A card with a link (e.g. Biggest shock -> Upsets page) is clickable as a whole
+    const card = href ? Object.assign(el("a", "point mover"), { href }) : el("article", "point");
     const iconEl = el("span", "point-icon", icon);
     iconEl.setAttribute("aria-hidden", "true");
     card.append(iconEl, el("div", "point-kicker", kicker), el("div", "point-headline", headline), el("div", "point-detail", detail));

@@ -705,3 +705,24 @@ a.match-link:hover .match { border-color: var(--accent); }
   .stat-predictions td, .stat-predictions th { white-space: normal; } /* wrap so the table fits a phone */
   .stat-predictions td:first-child { min-width: 5.5em; }
 }
+
+/* ---------- Upsets page (Surprise Index) ---------- */
+
+.upset-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+@media (max-width: 760px) { .upset-list { grid-template-columns: 1fr; } }
+.upset-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.upset-rank { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--text-muted); }
+.upset-index {
+  margin-left: auto;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  white-space: nowrap;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--pitch, #0c1210);
+  color: var(--neon);
+}
+.upset .match-teams { margin-bottom: 8px; }
+.upset-text { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
+.upset-check { margin-top: 28px; max-width: 720px; }
