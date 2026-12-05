@@ -5,19 +5,19 @@
    "team": "Inter",
    "elo": 1649,
    "attack": 1.92,
-   "defence": 0.79
+   "defence": 0.8
   },
   {
    "team": "Roma",
-   "elo": 1616,
-   "attack": 1.61,
+   "elo": 1610,
+   "attack": 1.58,
    "defence": 0.7
   },
   {
    "team": "Milan",
    "elo": 1582,
    "attack": 1.36,
-   "defence": 0.8
+   "defence": 0.81
   },
   {
    "team": "Como",
@@ -51,9 +51,9 @@
   },
   {
    "team": "Bologna",
-   "elo": 1515,
+   "elo": 1521,
    "attack": 1.08,
-   "defence": 0.89
+   "defence": 0.86
   },
   {
    "team": "Frosinone",
@@ -107,12 +107,12 @@
    "team": "Parma",
    "elo": 1424,
    "attack": 0.73,
-   "defence": 1.04
+   "defence": 1.05
   },
   {
    "team": "Lecce",
    "elo": 1409,
-   "attack": 0.71,
+   "attack": 0.72,
    "defence": 1.13
   },
   {
@@ -123,9 +123,9 @@
   }
  ],
  "goals_model": {
-  "base_goals": 1.174,
-  "home_boost": 1.139,
-  "rho": 0.002
+  "base_goals": 1.171,
+  "home_boost": 1.142,
+  "rho": 0.01
  },
  "elo_k": 10.0
 }

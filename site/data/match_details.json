@@ -9709,7 +9709,7 @@
    "away_xg": 0.97
   },
   "scorers": null,
-  "report": "Venezia and Bologna played out a goalless draw. Bologna were favourites (58%) but couldn't find a winner. Venezia had 14 shots (5 on target) to Bologna's 13 (6). After the round, Venezia's relegation chance went from 82% to 78%."
+  "report": "Venezia and Bologna played out a goalless draw. Bologna were favourites (58%) but couldn't find a winner. Venezia had 14 shots (5 on target) to Bologna's 13 (6). After the round, Venezia's relegation chance went from 82% to 79%."
  },
  "2026-11-28_Frosinone_Parma": {
   "h2h": [
@@ -10020,7 +10020,7 @@
    "away_xg": 0.47
   },
   "scorers": null,
-  "report": "Udinese edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (39%). Udinese had 14 shots (4 on target) to Fiorentina's 7 (3). After the round, Udinese's relegation chance went from 39% to 27%, and Fiorentina's from 10% to 12%."
+  "report": "Udinese edged past Fiorentina 1–0. Not what we expected: our model had Fiorentina as favourites (39%). Udinese had 14 shots (4 on target) to Fiorentina's 7 (3). After the round, Udinese's relegation chance went from 39% to 26%, and Fiorentina's from 10% to 13%."
  },
  "2026-11-29_Sassuolo_Napoli": {
   "h2h": [
@@ -10103,7 +10103,7 @@
    "away_xg": 1.51
   },
   "scorers": null,
-  "report": "Sassuolo and Napoli played out a goalless draw. Napoli were favourites (57%) but couldn't find a winner. Sassuolo had 11 shots (1 on target) to Napoli's 21 (8). After the round, Sassuolo's relegation chance went from 28% to 25%, and Napoli's top-4 chance from 15% to 9%."
+  "report": "Sassuolo and Napoli played out a goalless draw. Napoli were favourites (57%) but couldn't find a winner. Sassuolo had 11 shots (1 on target) to Napoli's 21 (8). After the round, Sassuolo's relegation chance went from 28% to 24%, and Napoli's top-4 chance from 15% to 9%."
  },
  "2026-11-29_Roma_Monza": {
   "h2h": [
@@ -10186,7 +10186,7 @@
    "away_xg": 0.88
   },
   "scorers": null,
-  "report": "Roma thrashed Monza 4–0. It went to form: our model made Roma favourites at 79%. Roma had 19 shots (8 on target) to Monza's 15 (3). A deserved win on the chances created (expected goals: Roma 3.3, Monza 0.9). After the round, Roma's title chance went from 34% to 32%, and Monza's relegation chance from 40% to 46%."
+  "report": "Roma thrashed Monza 4–0. It went to form: our model made Roma favourites at 79%. Roma had 19 shots (8 on target) to Monza's 15 (3). A deserved win on the chances created (expected goals: Roma 3.3, Monza 0.9). After the round, Roma's title chance went from 34% to 33%, and Monza's relegation chance from 40% to 46%."
  },
  "2026-11-29_Como_Juventus": {
   "h2h": [
@@ -10262,7 +10262,7 @@
    "away_xg": 0.77
   },
   "scorers": null,
-  "report": "Como thrashed Juventus 3–0. It went to form: our model made Como narrow favourites at 42%. Como had 18 shots (8 on target) to Juventus's 6 (1). Juventus finished with ten men. After the round, Como's title chance went from 5% to 7%, and Juventus's top-4 chance from 19% to 9%."
+  "report": "Como thrashed Juventus 3–0. It went to form: our model made Como narrow favourites at 42%. Como had 18 shots (8 on target) to Juventus's 6 (1). Juventus finished with ten men. After the round, Como's title chance went from 5% to 8%, and Juventus's top-4 chance from 19% to 9%."
  },
  "2026-11-30_Lecce_Atalanta": {
   "h2h": [
@@ -10345,7 +10345,7 @@
    "away_xg": 1.81
   },
   "scorers": null,
-  "report": "Atalanta edged past Lecce 2–1 away from home. It went to form: our model made Atalanta favourites at 57%. Lecce had 20 shots (8 on target) to Atalanta's 8 (4). After the round, Lecce's relegation chance went from 49% to 51%."
+  "report": "Atalanta edged past Lecce 2–1 away from home. It went to form: our model made Atalanta favourites at 57%. Lecce had 20 shots (8 on target) to Atalanta's 8 (4). After the round, Lecce's relegation chance went from 49% to 52%."
  },
  "2026-11-30_Cagliari_Milan": {
   "h2h": [
@@ -10428,9 +10428,9 @@
    "away_xg": 1.18
   },
   "scorers": null,
-  "report": "Milan edged past Cagliari 1–0 away from home. It went to form: our model made Milan favourites at 54%. Cagliari had 13 shots (3 on target) to Milan's 14 (4). After the round, Milan's top-4 chance went from 53% to 56%."
+  "report": "Milan edged past Cagliari 1–0 away from home. It went to form: our model made Milan favourites at 54%. Cagliari had 13 shots (3 on target) to Milan's 14 (4). After the round, Milan's top-4 chance went from 53% to 55%."
  },
- "2026-12-06_Bologna_Roma": {
+ "2026-12-04_Bologna_Roma": {
   "h2h": [
    {
     "date": "2026-04-25",
@@ -10479,13 +10479,13 @@
     "home": 1.96,
     "away": 2.37,
     "line": 4.5,
-    "p_over": 0.4353
+    "p_over": 0.4354
    },
    "shots": {
     "home": 12.49,
     "away": 11.48,
     "line": 24.5,
-    "p_over": 0.444
+    "p_over": 0.4438
    },
    "shots_on_target": {
     "home": 4.23,
@@ -10493,7 +10493,25 @@
     "line": 8.5,
     "p_over": 0.4154
    }
-  }
+  },
+  "stats": {
+   "home_shots": null,
+   "away_shots": null,
+   "home_on_target": null,
+   "away_on_target": null,
+   "home_corners": null,
+   "away_corners": null,
+   "home_fouls": null,
+   "away_fouls": null,
+   "home_yellow": null,
+   "away_yellow": null,
+   "home_red": null,
+   "away_red": null,
+   "home_xg": null,
+   "away_xg": null
+  },
+  "scorers": null,
+  "report": "Bologna stunned Roma 1–0. A real upset: our model gave Bologna only a 23% chance."
  },
  "2026-12-06_Fiorentina_Cagliari": {
   "h2h": [
@@ -20901,6 +20919,13 @@
  "2027-04-04_Roma_Bologna": {
   "h2h": [
    {
+    "date": "2026-12-04",
+    "home_team": "Bologna",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 0
+   },
+   {
     "date": "2026-04-25",
     "home_team": "Bologna",
     "away_team": "Roma",
@@ -20926,13 +20951,6 @@
     "home_team": "Roma",
     "away_team": "Bologna",
     "home_goals": 2,
-    "away_goals": 3
-   },
-   {
-    "date": "2024-04-22",
-    "home_team": "Roma",
-    "away_team": "Bologna",
-    "home_goals": 1,
     "away_goals": 3
    }
   ],
