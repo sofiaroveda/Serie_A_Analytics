@@ -26,14 +26,14 @@
  {
   "position": 3,
   "team": "Inter",
-  "played": 13,
+  "played": 14,
   "won": 10,
-  "drawn": 2,
+  "drawn": 3,
   "lost": 1,
-  "goals_for": 36,
-  "goals_against": 17,
+  "goals_for": 40,
+  "goals_against": 21,
   "goal_diff": 19,
-  "points": 32
+  "points": 33
  },
  {
   "position": 4,
@@ -50,26 +50,26 @@
  {
   "position": 5,
   "team": "Como",
-  "played": 13,
+  "played": 14,
   "won": 9,
   "drawn": 2,
-  "lost": 2,
+  "lost": 3,
   "goals_for": 23,
-  "goals_against": 10,
-  "goal_diff": 13,
+  "goals_against": 12,
+  "goal_diff": 11,
   "points": 29
  },
  {
   "position": 6,
   "team": "Frosinone",
-  "played": 13,
+  "played": 14,
   "won": 7,
-  "drawn": 2,
+  "drawn": 3,
   "lost": 4,
-  "goals_for": 28,
-  "goals_against": 20,
+  "goals_for": 32,
+  "goals_against": 24,
   "goal_diff": 8,
-  "points": 23
+  "points": 24
  },
  {
   "position": 7,
@@ -98,13 +98,13 @@
  {
   "position": 9,
   "team": "Napoli",
-  "played": 13,
+  "played": 14,
   "won": 5,
   "drawn": 4,
-  "lost": 4,
+  "lost": 5,
   "goals_for": 19,
-  "goals_against": 14,
-  "goal_diff": 5,
+  "goals_against": 15,
+  "goal_diff": 4,
   "points": 19
  },
  {
@@ -158,26 +158,26 @@
  {
   "position": 14,
   "team": "Lecce",
-  "played": 13,
-  "won": 3,
+  "played": 14,
+  "won": 4,
   "drawn": 1,
   "lost": 9,
-  "goals_for": 13,
+  "goals_for": 14,
   "goals_against": 27,
-  "goal_diff": -14,
-  "points": 10
+  "goal_diff": -13,
+  "points": 13
  },
  {
   "position": 15,
   "team": "Monza",
-  "played": 13,
-  "won": 3,
+  "played": 14,
+  "won": 4,
   "drawn": 1,
   "lost": 9,
-  "goals_for": 20,
+  "goals_for": 22,
   "goals_against": 29,
-  "goal_diff": -9,
-  "points": 10
+  "goal_diff": -7,
+  "points": 13
  },
  {
   "position": 16,

@@ -3,9 +3,9 @@
  "teams": [
   {
    "team": "Inter",
-   "elo": 1649,
-   "attack": 1.92,
-   "defence": 0.8
+   "elo": 1646,
+   "attack": 1.94,
+   "defence": 0.84
   },
   {
    "team": "Roma",
@@ -17,13 +17,7 @@
    "team": "Milan",
    "elo": 1582,
    "attack": 1.36,
-   "defence": 0.81
-  },
-  {
-   "team": "Como",
-   "elo": 1575,
-   "attack": 1.33,
-   "defence": 0.67
+   "defence": 0.8
   },
   {
    "team": "Lazio",
@@ -32,9 +26,15 @@
    "defence": 0.8
   },
   {
-   "team": "Napoli",
+   "team": "Como",
    "elo": 1565,
-   "attack": 1.2,
+   "attack": 1.28,
+   "defence": 0.68
+  },
+  {
+   "team": "Napoli",
+   "elo": 1558,
+   "attack": 1.16,
    "defence": 0.72
   },
   {
@@ -57,21 +57,21 @@
   },
   {
    "team": "Frosinone",
-   "elo": 1479,
-   "attack": 1.45,
-   "defence": 1.26
+   "elo": 1481,
+   "attack": 1.57,
+   "defence": 1.31
   },
   {
    "team": "Fiorentina",
    "elo": 1461,
    "attack": 1.05,
-   "defence": 1.08
+   "defence": 1.07
   },
   {
    "team": "Genoa",
    "elo": 1460,
-   "attack": 0.89,
-   "defence": 0.97
+   "attack": 0.88,
+   "defence": 0.96
   },
   {
    "team": "Torino",
@@ -92,40 +92,40 @@
    "defence": 1.01
   },
   {
+   "team": "Monza",
+   "elo": 1439,
+   "attack": 1.01,
+   "defence": 1.35
+  },
+  {
    "team": "Sassuolo",
    "elo": 1435,
    "attack": 1.01,
    "defence": 1.24
   },
   {
-   "team": "Monza",
-   "elo": 1429,
-   "attack": 0.97,
-   "defence": 1.41
-  },
-  {
    "team": "Parma",
    "elo": 1424,
-   "attack": 0.73,
-   "defence": 1.05
+   "attack": 0.72,
+   "defence": 1.04
   },
   {
    "team": "Lecce",
-   "elo": 1409,
+   "elo": 1416,
    "attack": 0.72,
-   "defence": 1.13
+   "defence": 1.09
   },
   {
    "team": "Venezia",
    "elo": 1408,
    "attack": 0.63,
-   "defence": 1.2
+   "defence": 1.19
   }
  ],
  "goals_model": {
-  "base_goals": 1.171,
-  "home_boost": 1.142,
-  "rho": 0.01
+  "base_goals": 1.174,
+  "home_boost": 1.147,
+  "rho": 0.021
  },
  "elo_k": 10.0
 }
