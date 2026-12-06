@@ -1,0 +1,226 @@
+{
+ "season": "2026/27",
+ "matchday": 15,
+ "forecasts": [
+  {
+   "match_id": "2026-12-13_Atalanta_Genoa",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Atalanta",
+   "away_team": "Genoa",
+   "model": "elo",
+   "p_home": 0.5867,
+   "p_draw": 0.2499,
+   "p_away": 0.1634,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Cagliari_Venezia",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Cagliari",
+   "away_team": "Venezia",
+   "model": "elo",
+   "p_home": 0.5041,
+   "p_draw": 0.2816,
+   "p_away": 0.2143,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Como_Bologna",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Como",
+   "away_team": "Bologna",
+   "model": "elo",
+   "p_home": 0.5297,
+   "p_draw": 0.2728,
+   "p_away": 0.1975,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Inter_Torino",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Inter",
+   "away_team": "Torino",
+   "model": "elo",
+   "p_home": 0.8048,
+   "p_draw": 0.1322,
+   "p_away": 0.063,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Juventus_Monza",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Juventus",
+   "away_team": "Monza",
+   "model": "elo",
+   "p_home": 0.6833,
+   "p_draw": 0.2028,
+   "p_away": 0.1139,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Lazio_Roma",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Lazio",
+   "away_team": "Roma",
+   "model": "elo",
+   "p_home": 0.3493,
+   "p_draw": 0.3101,
+   "p_away": 0.3406,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Lecce_Sassuolo",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Lecce",
+   "away_team": "Sassuolo",
+   "model": "elo",
+   "p_home": 0.3951,
+   "p_draw": 0.3069,
+   "p_away": 0.298,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Napoli_Milan",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Napoli",
+   "away_team": "Milan",
+   "model": "elo",
+   "p_home": 0.3828,
+   "p_draw": 0.3083,
+   "p_away": 0.3089,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Parma_Fiorentina",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Parma",
+   "away_team": "Fiorentina",
+   "model": "elo",
+   "p_home": 0.3562,
+   "p_draw": 0.31,
+   "p_away": 0.3338,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Udinese_Frosinone",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Udinese",
+   "away_team": "Frosinone",
+   "model": "elo",
+   "p_home": 0.3546,
+   "p_draw": 0.31,
+   "p_away": 0.3354,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Atalanta_Genoa",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Atalanta",
+   "away_team": "Genoa",
+   "model": "dc",
+   "p_home": 0.5461,
+   "p_draw": 0.2358,
+   "p_away": 0.2181,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Cagliari_Venezia",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Cagliari",
+   "away_team": "Venezia",
+   "model": "dc",
+   "p_home": 0.5092,
+   "p_draw": 0.2788,
+   "p_away": 0.212,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Como_Bologna",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Como",
+   "away_team": "Bologna",
+   "model": "dc",
+   "p_home": 0.5182,
+   "p_draw": 0.2585,
+   "p_away": 0.2233,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Inter_Torino",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Inter",
+   "away_team": "Torino",
+   "model": "dc",
+   "p_home": 0.7608,
+   "p_draw": 0.1394,
+   "p_away": 0.0998,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Juventus_Monza",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Juventus",
+   "away_team": "Monza",
+   "model": "dc",
+   "p_home": 0.6738,
+   "p_draw": 0.1843,
+   "p_away": 0.1419,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Lazio_Roma",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Lazio",
+   "away_team": "Roma",
+   "model": "dc",
+   "p_home": 0.3008,
+   "p_draw": 0.2523,
+   "p_away": 0.447,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Lecce_Sassuolo",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Lecce",
+   "away_team": "Sassuolo",
+   "model": "dc",
+   "p_home": 0.3453,
+   "p_draw": 0.2649,
+   "p_away": 0.3898,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Napoli_Milan",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Napoli",
+   "away_team": "Milan",
+   "model": "dc",
+   "p_home": 0.3907,
+   "p_draw": 0.2698,
+   "p_away": 0.3396,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Parma_Fiorentina",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Parma",
+   "away_team": "Fiorentina",
+   "model": "dc",
+   "p_home": 0.3045,
+   "p_draw": 0.2736,
+   "p_away": 0.4219,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  },
+  {
+   "match_id": "2026-12-13_Udinese_Frosinone",
+   "kickoff": "2026-12-13 nan",
+   "home_team": "Udinese",
+   "away_team": "Frosinone",
+   "model": "dc",
+   "p_home": 0.3195,
+   "p_draw": 0.2108,
+   "p_away": 0.4696,
+   "recorded_at": "2026-12-06T03:17:46+00:00"
+  }
+ ]
+}
