@@ -15,15 +15,15 @@
   },
   {
    "team": "Milan",
-   "elo": 1582,
-   "attack": 1.35,
-   "defence": 0.8
+   "elo": 1584,
+   "attack": 1.34,
+   "defence": 0.79
   },
   {
    "team": "Lazio",
    "elo": 1569,
-   "attack": 1.24,
-   "defence": 0.8
+   "attack": 1.25,
+   "defence": 0.81
   },
   {
    "team": "Como",
@@ -32,22 +32,22 @@
    "defence": 0.68
   },
   {
+   "team": "Juventus",
+   "elo": 1563,
+   "attack": 1.26,
+   "defence": 0.75
+  },
+  {
    "team": "Napoli",
    "elo": 1558,
    "attack": 1.16,
    "defence": 0.72
   },
   {
-   "team": "Juventus",
-   "elo": 1556,
-   "attack": 1.22,
-   "defence": 0.76
-  },
-  {
    "team": "Atalanta",
-   "elo": 1530,
-   "attack": 1.3,
-   "defence": 0.93
+   "elo": 1531,
+   "attack": 1.32,
+   "defence": 0.94
   },
   {
    "team": "Bologna",
@@ -58,8 +58,8 @@
   {
    "team": "Frosinone",
    "elo": 1481,
-   "attack": 1.56,
-   "defence": 1.31
+   "attack": 1.57,
+   "defence": 1.3
   },
   {
    "team": "Fiorentina",
@@ -80,12 +80,6 @@
    "defence": 1.08
   },
   {
-   "team": "Udinese",
-   "elo": 1444,
-   "attack": 0.93,
-   "defence": 1.09
-  },
-  {
    "team": "Cagliari",
    "elo": 1440,
    "attack": 0.83,
@@ -98,6 +92,12 @@
    "defence": 1.35
   },
   {
+   "team": "Udinese",
+   "elo": 1437,
+   "attack": 0.91,
+   "defence": 1.13
+  },
+  {
    "team": "Sassuolo",
    "elo": 1435,
    "attack": 1.0,
@@ -105,9 +105,9 @@
   },
   {
    "team": "Parma",
-   "elo": 1424,
-   "attack": 0.72,
-   "defence": 1.04
+   "elo": 1421,
+   "attack": 0.71,
+   "defence": 1.02
   },
   {
    "team": "Lecce",
@@ -123,9 +123,9 @@
   }
  ],
  "goals_model": {
-  "base_goals": 1.176,
-  "home_boost": 1.146,
-  "rho": 0.021
+  "base_goals": 1.172,
+  "home_boost": 1.152,
+  "rho": 0.024
  },
  "elo_k": 10.0
 }
