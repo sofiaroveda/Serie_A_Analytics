@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "teams": [
   {
    "team": "Inter",
@@ -16,7 +16,7 @@
   {
    "team": "Milan",
    "elo": 1582,
-   "attack": 1.36,
+   "attack": 1.35,
    "defence": 0.8
   },
   {
@@ -46,8 +46,8 @@
   {
    "team": "Atalanta",
    "elo": 1530,
-   "attack": 1.31,
-   "defence": 0.94
+   "attack": 1.3,
+   "defence": 0.93
   },
   {
    "team": "Bologna",
@@ -58,7 +58,7 @@
   {
    "team": "Frosinone",
    "elo": 1481,
-   "attack": 1.57,
+   "attack": 1.56,
    "defence": 1.31
   },
   {
@@ -70,14 +70,14 @@
   {
    "team": "Genoa",
    "elo": 1460,
-   "attack": 0.88,
-   "defence": 0.96
+   "attack": 0.9,
+   "defence": 0.98
   },
   {
    "team": "Torino",
    "elo": 1456,
-   "attack": 0.95,
-   "defence": 1.07
+   "attack": 0.96,
+   "defence": 1.08
   },
   {
    "team": "Udinese",
@@ -100,8 +100,8 @@
   {
    "team": "Sassuolo",
    "elo": 1435,
-   "attack": 1.01,
-   "defence": 1.24
+   "attack": 1.0,
+   "defence": 1.23
   },
   {
    "team": "Parma",
@@ -123,8 +123,8 @@
   }
  ],
  "goals_model": {
-  "base_goals": 1.174,
-  "home_boost": 1.147,
+  "base_goals": 1.176,
+  "home_boost": 1.146,
   "rho": 0.021
  },
  "elo_k": 10.0

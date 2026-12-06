@@ -122,14 +122,14 @@
  {
   "position": 11,
   "team": "Genoa",
-  "played": 13,
+  "played": 14,
   "won": 5,
-  "drawn": 1,
+  "drawn": 2,
   "lost": 7,
-  "goals_for": 13,
-  "goals_against": 20,
+  "goals_for": 15,
+  "goals_against": 22,
   "goal_diff": -7,
-  "points": 16
+  "points": 17
  },
  {
   "position": 12,
@@ -146,14 +146,14 @@
  {
   "position": 13,
   "team": "Torino",
-  "played": 13,
+  "played": 14,
   "won": 4,
-  "drawn": 2,
+  "drawn": 3,
   "lost": 7,
-  "goals_for": 16,
-  "goals_against": 20,
+  "goals_for": 18,
+  "goals_against": 22,
   "goal_diff": -4,
-  "points": 14
+  "points": 15
  },
  {
   "position": 14,
