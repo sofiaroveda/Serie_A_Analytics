@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T21:55+00:00",
+ "generated_at": "2026-12-08T05:06+00:00",
  "season": "2026/27",
- "matches_played": 138,
- "last_result_date": "2026-12-06",
- "favourite_win_rate": 0.6385,
+ "matches_played": 140,
+ "last_result_date": "2026-12-07",
+ "favourite_win_rate": 0.6214,
  "scoreboard": {
-  "matches": 130,
-  "market_rps": 0.1832,
-  "market_hit_rate": 0.6385,
-  "elo_rps": 0.1841,
-  "elo_hit_rate": 0.6231,
-  "dc_rps": 0.1847,
-  "dc_hit_rate": 0.6308
+  "matches": 140,
+  "market_rps": 0.1885,
+  "market_hit_rate": 0.6214,
+  "elo_rps": 0.1894,
+  "elo_hit_rate": 0.6071,
+  "dc_rps": 0.192,
+  "dc_hit_rate": 0.6071
  },
- "current_matchday": 14,
+ "current_matchday": 15,
  "matchdays": 38
 }
