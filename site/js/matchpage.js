@@ -42,7 +42,7 @@ function predictionBlock(match) {
   if (!p) return el("p", "muted", "Prediction not available.");
   const happened = match.status === "played" ? RESULT_TO_OUTCOME[match.result] : null;
   const box = el("div", "match");
-  box.append(el("div", "forecast-title", "Our prediction"), probabilityBar(p, match, "Our prediction", happened, { big: true }), verdict(match, p, happened));
+  box.append(probabilityBar(p, match, "Our prediction", happened, { big: true }), verdict(match, p, happened));
   return box;
 }
 
@@ -81,6 +81,7 @@ function statsBlock(match, stats) {
     const left = el("span", "home"), right = el("span", "away");
     left.style.flexGrow = total ? h : 1;
     right.style.flexGrow = total ? a : 1;
+    if (!total) bar.classList.add("empty"); // 0–0: a plain grey bar rather than a misleading half-and-half
     bar.append(left, right);
     const middle = el("div", "stat-label");
     middle.append(el("span", "", label), bar);
@@ -233,7 +234,8 @@ async function main() {
     if (match.status === "played") {
       main.append(
         section("Match report", el("p", "report", info.report ?? "")),
-        section("Goals", scorersBlock(match, info.scorers)),
+        // Scorers only appear once openfootball's volunteers add them; until then the section is left out
+        ...(info.scorers ? [section("Goals", scorersBlock(match, info.scorers))] : []),
         section("Our prediction", predictionBlock(match)),
         section("Match stats", statsBlock(match, info.stats ?? {})),
         section("Predicted vs actual", ...[statPredictionsBlock(match, info)].flat()),

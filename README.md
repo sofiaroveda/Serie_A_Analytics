@@ -147,7 +147,7 @@ Static site in `site/`: plain HTML, CSS and JavaScript (ES modules), no framewor
 
 **Design rules**
 - "Floodlights" look: near-black header and hero (`--pitch: #0c1210`) with the green-white-red stripe on top, a whole pitch drawn faintly in the hero (never cut off), bright green (`--neon`) for highlights, rounded pill chips, Barlow / Barlow Condensed fonts, our own football logo.
-- Flat and clean: no drop shadows, hairline borders, rows grouped in one box rather than a box each. Rejected looks: plain white, mown-pitch stripes, a cut-off centre circle, a plain dropdown for matchdays.
+- Flat and clean: no drop shadows, hairline borders, rows grouped in one box rather than a box each, soft tints rather than solid colour blocks in tables, sections left out rather than shown empty. The Data lab shows each matchday as one comparison table (a small block per match on phones). Rejected looks: plain white, mown-pitch stripes, a cut-off centre circle, a plain dropdown for matchdays.
 - Teams are shown as **mini kit shirts** of each club's traditional home colours. **Never use the official Serie A logo or club crests** (trademarks; the site must not look official). The footer says the site is independent.
 - **Keep it simple for casual fans:** the Matches page shows only our prediction (the goals model) and a plain verdict (✓ Called it / ✗ Upset / ✗ Not this time). Bookmaker and Elo comparisons live in the Data lab. Don't show a "results we called right" talking point.
 - **No formulas on the site:** plain descriptions and numbers only; the maths stays in the model guide.
