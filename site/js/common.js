@@ -115,3 +115,11 @@ export function showError(container, error) {
   container.replaceChildren(el("p", "empty", `Sorry, the data could not be loaded. ${error.message}`));
   console.error(error);
 }
+
+// The "More" menu in the header is a <details> element, so it opens and closes without
+// JavaScript. This just closes it when you click or tap anywhere else on the page.
+document.addEventListener("click", (event) => {
+  for (const menu of document.querySelectorAll("details.nav-more[open]")) {
+    if (!menu.contains(event.target)) menu.open = false;
+  }
+});
