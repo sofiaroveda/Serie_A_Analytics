@@ -1,6 +1,6 @@
 // Team page (team.html?team=Inter): the team's "share price" over the season, its biggest
 // moves, form, ratings, next matches and results.
-import { loadData, el, formatDate, probs, probabilityBar, enableTooltips, showError } from "./common.js";
+import { loadData, el, formatDate, percent, probs, enableTooltips, showError } from "./common.js";
 import { kitBadge } from "./teams.js";
 import { matchUrl } from "./match.js";
 import { METRICS, price, changeBadge, series, teamLink } from "./stocks.js";
@@ -117,10 +117,13 @@ function renderForm(team, matches) {
   const results = document.getElementById("results");
   for (const m of [...played].reverse()) {
     const row = el("li");
-    const link = el("a", "", resultText(team, m));
+    const link = el("a", "list-row");
     link.href = matchUrl(m);
-    row.append(el("span", `form-chip small ${outcomeFor(team, m)}`, outcomeFor(team, m)),
-      el("span", "muted", `MD ${m.matchday} · ${formatDate(m.date)}`), link);
+    const text = resultText(team, m);
+    link.append(el("span", `form-chip small ${outcomeFor(team, m)}`, outcomeFor(team, m)),
+      el("span", "list-main", text[0].toUpperCase() + text.slice(1)),
+      el("span", "muted small list-side", `MD ${m.matchday} · ${formatDate(m.date)}`));
+    row.append(link);
     results.append(row);
   }
   if (!played.length) results.append(el("li", "muted", "No matches played yet."));
@@ -146,23 +149,31 @@ function renderRatings(team, ratings) {
 
 function renderNext(team, matches) {
   const next = matches.filter((m) => m.status === "upcoming" && (m.home_team === team || m.away_team === team)).slice(0, 5);
-  const container = document.getElementById("next");
-  if (!next.length) container.append(el("p", "muted", "No matches left this season."));
+  const list = document.getElementById("next");
+  if (!next.length) list.append(el("li", "muted", "No matches left this season."));
   for (const m of next) {
-    const card = el("article", "match compact");
-    const head = el("div", "compact-head");
-    const opponent = m.home_team === team ? m.away_team : m.home_team;
-    head.append(el("span", "muted small", `MD ${m.matchday} · ${formatDate(m.date)} · ${m.home_team === team ? "home" : "away"}`));
-    const vs = el("span", "compact-vs");
-    vs.append(m.home_team === team ? "vs " : "at ", teamLink(opponent));
-    head.append(vs);
-    card.append(head);
+    const home = m.home_team === team;
+    const opponent = home ? m.away_team : m.home_team;
+    const row = el("li");
+    const link = el("a", "list-row");
+    link.href = matchUrl(m);
+    const who = el("span", "list-main next-opponent");
+    who.append(home ? "vs " : "at ", kitBadge(opponent), opponent);
+    link.append(who, el("span", "muted small list-side", `MD ${m.matchday} · ${formatDate(m.date)}`));
+    // Our chances from this team's point of view, so the colours always mean the same thing
     const p = probs(m, MAIN);
-    if (p) card.append(probabilityBar(p, m, "Our prediction", null));
-    const more = el("a", "match-more", "Match preview →");
-    more.href = matchUrl(m);
-    card.append(more);
-    container.append(card);
+    if (p) {
+      const chances = el("span", "wdl");
+      for (const [label, value, cls] of [["W", home ? p.home : p.away, "W"], ["D", p.draw, "D"], ["L", home ? p.away : p.home, "L"]]) {
+        const item = el("span", `wdl-item ${cls}`);
+        item.append(el("span", "wdl-label", label), percent(value));
+        chances.append(item);
+      }
+      chances.title = `Our prediction for ${team}: win ${percent(home ? p.home : p.away)}, draw ${percent(p.draw)}, lose ${percent(home ? p.away : p.home)}`;
+      link.append(chances);
+    }
+    row.append(link);
+    list.append(row);
   }
 }
 

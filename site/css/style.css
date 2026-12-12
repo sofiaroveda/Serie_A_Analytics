@@ -786,3 +786,44 @@ a.match-link:hover .match { border-color: var(--accent); }
 .match-grid .verdict .detail { display: block; } /* the long sentence goes on its own line */
 .match-grid .verdict .detail::before { content: none; }
 .match-grid .verdict .detail::first-letter { text-transform: uppercase; }
+
+/* Stat strip: several numbers in one box, split by thin lines (team page tickers and ratings) */
+.stats.strip { gap: 0; grid-template-columns: repeat(3, 1fr); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.stats.strip .stat { border: none; border-radius: 0; background: none; padding: 12px 16px; }
+.stats.strip .stat + .stat { border-left: 1px solid var(--border); }
+.stats.strip .stat-value { font-size: 1.7rem; }
+@media (max-width: 600px) {
+  .stats.strip .stat { padding: 10px 10px; }
+  .stats.strip .stat-value { font-size: 1.3rem; }
+  .stats.strip .stat-label { font-size: 0.78rem; }
+}
+
+/* List card: rows in one box, split by thin lines; each row is a link */
+.list-card { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.list-card > li + li { border-top: 1px solid var(--border); }
+.list-card > li.muted { padding: 12px 14px; }
+.list-row { display: flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; padding: 10px 14px; color: inherit; text-decoration: none; }
+.list-row:hover { background: var(--surface-2); }
+.list-card > li:first-child .list-row { border-radius: var(--radius) var(--radius) 0 0; }
+.list-card > li:last-child .list-row { border-radius: 0 0 var(--radius) var(--radius); }
+.list-row .form-chip.small { margin-right: 0; }
+.list-main { font-weight: 600; }
+.list-side { margin-left: auto; }
+.next-opponent { display: inline-flex; align-items: center; gap: 6px; }
+
+/* Win / draw / lose chances from one team's point of view */
+.wdl { display: flex; gap: 10px; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.9rem; }
+.wdl-item { display: inline-flex; align-items: center; gap: 4px; min-width: 3.6em; }
+.wdl-label { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 4px; font-size: 0.7rem; color: #ffffff; }
+.wdl-item.W .wdl-label { background: #1f9d55; }
+.wdl-item.D .wdl-label { background: #8a8d8f; }
+.wdl-item.L .wdl-label { background: #c62828; }
+@media (max-width: 520px) {
+  .list-row .wdl { width: 100%; } /* on phones the chances go on their own line */
+}
+
+/* Biggest moves: one box with lines between, like the lists */
+.moves { gap: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.moves li { background: none; border: none; border-radius: 0; }
+.moves li + li { border-top: 1px solid var(--border); }
+.stats.strip .stat, .stats.strip .stat-label { text-align: left; }
