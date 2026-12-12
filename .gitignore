@@ -13,5 +13,5 @@ data/processed/
 # macOS
 .DS_Store
 
-# Local preview settings for the Claude desktop app
+# Local editor settings (preview server config)
 .claude/launch.json

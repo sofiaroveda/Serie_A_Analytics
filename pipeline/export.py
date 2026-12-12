@@ -19,7 +19,7 @@ from pipeline.tiebreak import order_teams
 
 SITE_DATA_DIR = ROOT / "site" / "data"
 
-# Benchmark order (see CLAUDE.md, Market comparison): Pinnacle closing where it
+# Benchmark order (see README.md, "Market comparison"): Pinnacle closing where it
 # exists, otherwise the market-average closing price for that match.
 CLOSING_SOURCES = ["pin_close", "avg_close", "b365_close"]
 PRE_MATCH_SOURCES = ["pin", "avg", "b365"]
