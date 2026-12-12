@@ -772,7 +772,7 @@ a.match-link:hover .match { border-color: var(--accent); }
 #talking-points .point-detail { font-size: 0.82rem; }
 
 /* Matches: one short intro line with the colour key, then a two-column grid of compact cards */
-.matchday-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; }
+.matchday-intro { margin-bottom: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; }
 .matchday-intro .legend { margin: 0; }
 .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 @media (max-width: 760px) { .match-grid { grid-template-columns: 1fr; } }
@@ -827,3 +827,33 @@ a.match-link:hover .match { border-color: var(--accent); }
 .moves li { background: none; border: none; border-radius: 0; }
 .moves li + li { border-top: 1px solid var(--border); }
 .stats.strip .stat, .stats.strip .stat-label { text-align: left; }
+
+/* Data lab: one table per matchday comparing the bookmakers and our two models */
+h2.first { margin-top: 0; }
+table.compare th, table.compare td { text-align: left; vertical-align: middle; }
+table.compare th.team, table.compare td.team { width: auto; }
+.compare-match { display: grid; gap: 2px; color: inherit; text-decoration: none; }
+.compare-match:hover .compare-teams { text-decoration: underline; }
+.compare-teams { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; font-weight: 600; white-space: nowrap; }
+.compare-teams .kit { width: 18px; height: 17px; vertical-align: 0; margin: 0; }
+td.chances { min-width: 96px; }
+td.chances .prob-bar { height: 6px; gap: 1px; margin-bottom: 4px; }
+td.chances .prob-seg { font-size: 0; } /* the numbers go underneath instead */
+.chance-numbers { font-size: 0.82rem; color: var(--text-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.chance-numbers .hit { color: var(--good); font-weight: 700; }
+td.gap { white-space: nowrap; font-size: 0.85rem; }
+/* Phones: each match becomes a small block (match on top, the three forecasts side by side) */
+@media (max-width: 600px) {
+  table.compare thead { display: none; }
+  table.compare, table.compare tbody { display: block; }
+  table.compare tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 10px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  table.compare tbody tr:last-child { border-bottom: none; }
+  table.compare td { display: block; padding: 0; border: none; min-width: 0; }
+  table.compare td.team, table.compare td.gap { grid-column: 1 / -1; }
+  table.compare td[data-label]::before { content: attr(data-label); display: block; font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 2px; }
+  table.compare td.gap { display: flex; gap: 6px; align-items: baseline; }
+  table.compare td.gap::before { display: inline; margin: 0; }
+  table.compare td.gap.none { display: none; } /* nothing to say: save the space */
+  .compare-match { grid-template-columns: 1fr auto; align-items: center; }
+  .compare-teams { white-space: normal; }
+}

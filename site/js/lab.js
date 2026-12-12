@@ -1,7 +1,8 @@
 // Data lab: our two models side by side with the bookmakers, this season's scoreboard,
 // and the 12-season walk-forward backtest.
 import { loadData, formatDate, percent, el, probs, probabilityBar, outcomeLegend, enableTooltips, showError } from "./common.js";
-import { RESULT_TO_OUTCOME, OUTCOMES, groupByDate, matchHeader, matchdayStatus, matchUrl } from "./match.js";
+import { RESULT_TO_OUTCOME, OUTCOMES, groupByDate, matchdayStatus, matchUrl } from "./match.js";
+import { kitBadge } from "./teams.js";
 import { setUpStrip } from "./strip.js";
 
 // Forecasters shown for each match: key prefix in the data files and label
@@ -37,63 +38,87 @@ async function main() {
 function renderMatchday(n) {
   const container = document.getElementById("matchday");
   const matches = allMatches.filter((m) => m.matchday === n);
-  container.replaceChildren(el("h2", "", matchdayStatus(n, matches)), outcomeLegend());
+  const intro = el("div", "matchday-intro");
+  intro.append(el("span", "muted small", "Home win · draw · away win, in %. Green = what happened. Tap a match for its page."), outcomeLegend());
+  container.replaceChildren(el("h2", "", matchdayStatus(n, matches)), intro);
+
+  const table = el("table", "compare");
+  const head = el("tr");
+  head.append(el("th", "team", "Match"));
+  for (const { label } of FORECASTERS) head.append(el("th", "", label));
+  head.append(el("th", "gap-head", "Biggest gap"));
+  const thead = el("thead");
+  thead.append(head);
+  const body = el("tbody");
   for (const [date, dayMatches] of groupByDate(matches)) {
-    container.append(el("h3", "day-heading", formatDate(date)));
-    for (const match of dayMatches) container.append(comparisonCard(match));
+    for (const match of dayMatches) body.append(comparisonRow(match, formatDate(date)));
   }
+  table.append(thead, body);
+  const wrap = el("div", "table-wrap");
+  wrap.append(table);
+  container.append(wrap);
 }
 
-function comparisonCard(match) {
+/** One match: teams and score, then each forecaster's home / draw / away chances, then the biggest gap. */
+function comparisonRow(match, dateLabel) {
   const happened = match.status === "played" ? RESULT_TO_OUTCOME[match.result] : null;
-  const card = el("article", "match");
-  card.append(matchHeader(match));
+  const tr = el("tr");
+  const cell = el("td", "team");
+  const link = el("a", "compare-match");
+  link.href = matchUrl(match);
+  const teams = el("span", "compare-teams");
+  const score = match.status === "played" ? `${match.home_goals}–${match.away_goals}` : "v";
+  teams.append(kitBadge(match.home_team), ` ${match.home_team} `, el("strong", "", score), ` ${match.away_team} `, kitBadge(match.away_team));
+  link.append(teams, el("span", "muted small", dateLabel));
+  cell.append(link);
+  tr.append(cell);
 
-  const rows = el("div", "forecasts");
   for (const { prefix, label } of FORECASTERS) {
     const p = probs(match, prefix);
-    rows.append(el("span", "forecast-label", label));
-    rows.append(p ? probabilityBar(p, match, label, happened) : el("span", "muted small", "Odds not published yet"));
+    const td = el("td", "chances");
+    td.dataset.label = label; // shown above the numbers on phones, where the header row is hidden
+    if (!p) {
+      td.append(el("span", "muted small", "–"));
+      td.title = "Odds not published yet";
+    } else {
+      td.append(probabilityBar(p, match, label, happened));
+      const numbers = el("span", "chance-numbers");
+      OUTCOMES.forEach((o, i) => {
+        if (i) numbers.append(" · ");
+        numbers.append(el("span", o === happened ? "hit" : "", Math.round(p[o] * 100)));
+      });
+      td.append(numbers);
+    }
+    tr.append(td);
   }
-  card.append(rows);
-
-  const gap = disagreement(match);
-  if (gap) card.append(gap);
-
-  const facts = el("div", "facts");
-  const addFact = (label, value) => {
-    const item = el("span", "", `${label} `);
-    item.append(el("strong", "", value));
-    facts.append(item);
-  };
-  if (match.dc_xg_home !== null) addFact("Expected goals", `${match.dc_xg_home.toFixed(1)}–${match.dc_xg_away.toFixed(1)}`);
-  if (match.dc_score) addFact("Most likely score", match.dc_score.replace("-", "–"));
-  if (match.dc_over_2_5 !== null) addFact("Over 2.5 goals", percent(match.dc_over_2_5));
-  if (match.dc_btts !== null) addFact("Both teams score", percent(match.dc_btts));
-  if (match.odds_source) addFact("Odds", match.odds_source);
-  card.append(facts);
-  const more = el("a", "match-more", "Match page →");
-  more.href = matchUrl(match);
-  card.append(more);
-  return card;
+  tr.append(gapCell(match));
+  return tr;
 }
 
-/** Where the goals model and the bookmakers differ most on this match (null if no odds yet). */
-function disagreement(match) {
+/** Where the goals model and the bookmakers differ most: "+8 Inter" (our model higher), or "–" if within 5 points. */
+function gapCell(match) {
+  const td = el("td", "gap");
+  td.dataset.label = "Biggest gap";
   const model = probs(match, "dc");
   const market = probs(match, "p");
-  if (!model || !market) return null;
-  const biggest = OUTCOMES.reduce((a, b) => (Math.abs(model[a] - market[a]) >= Math.abs(model[b] - market[b]) ? a : b));
-  const gap = model[biggest] - market[biggest];
-  if (Math.abs(gap) < GAP_WORTH_MENTIONING) {
-    return el("p", "gap-note", "Model and bookmakers broadly agree (within 5 points on every outcome).");
+  if (!model || !market) {
+    td.classList.add("none");
+    td.append(el("span", "muted", "–"));
+    return td;
   }
-  const outcome = biggest === "draw" ? "a draw" : `${biggest === "home" ? match.home_team : match.away_team} winning`;
-  const note = el("p", "gap-note strong");
-  const points = Math.abs(Math.round(model[biggest] * 100) - Math.round(market[biggest] * 100)); // match the % shown
-  note.append(el("strong", "", `${points}-point gap: `),
-    `our model rates ${outcome} ${gap > 0 ? "higher" : "lower"} than the bookmakers (${percent(model[biggest])} vs ${percent(market[biggest])}).`);
-  return note;
+  const biggest = OUTCOMES.reduce((a, b) => (Math.abs(model[a] - market[a]) >= Math.abs(model[b] - market[b]) ? a : b));
+  const points = Math.round(model[biggest] * 100) - Math.round(market[biggest] * 100); // match the % shown
+  if (Math.abs(points) < GAP_WORTH_MENTIONING * 100) {
+    td.classList.add("none");
+    td.append(el("span", "muted", "–"));
+    td.title = "Model and bookmakers within 5 points on every outcome";
+    return td;
+  }
+  const outcome = biggest === "draw" ? "Draw" : biggest === "home" ? match.home_team : match.away_team;
+  td.append(el("strong", "", `${points > 0 ? "+" : "−"}${Math.abs(points)}`), ` ${outcome}`);
+  td.title = `Our goals model rates ${biggest === "draw" ? "a draw" : `${outcome} winning`} ${points > 0 ? "higher" : "lower"} ` +
+    `than the bookmakers (${percent(model[biggest])} vs ${percent(market[biggest])})`;
+  return td;
 }
 
 // ---------- This season's scoreboard ----------
