@@ -69,7 +69,7 @@ export function outlook(match, p) {
 /** One line under the bar: the outlook before the match, or how the prediction did after it. */
 export function verdict(match, p, happened) {
   if (!happened) return el("div", "verdict neutral", outlook(match, p));
-  const detail = el("span", "detail", `· ${chanceText(match, happened, p[happened])}`);
+  const detail = el("span", "detail", chanceText(match, happened, p[happened])); // "· " added by CSS
   if (favourite(p) === happened) {
     const line = el("div", "verdict good", "✓ Called it ");
     line.append(detail);

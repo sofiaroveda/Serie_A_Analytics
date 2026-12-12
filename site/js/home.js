@@ -140,10 +140,14 @@ function renderTalkingPoints(matches, simulation) {
 function renderMatchday(n) {
   const container = document.getElementById("matchday");
   const matches = allMatches.filter((m) => m.matchday === n);
-  container.replaceChildren(el("h2", "", matchdayStatus(n, matches)), outcomeLegend());
+  const intro = el("div", "matchday-intro");
+  intro.append(el("span", "muted small", "Our prediction for each match. Tap a match for the details."), outcomeLegend());
+  container.replaceChildren(el("h2", "", matchdayStatus(n, matches)), intro);
   for (const [date, dayMatches] of groupByDate(matches)) {
     container.append(el("h3", "day-heading", formatDate(date)));
-    for (const match of dayMatches) container.append(matchCard(match));
+    const grid = el("div", "match-grid"); // two columns on wide screens, one on phones
+    for (const match of dayMatches) grid.append(matchCard(match));
+    container.append(grid);
   }
 }
 
@@ -157,9 +161,7 @@ function matchCard(match) {
     card.append(el("p", "muted small", "Prediction not available."));
     return card;
   }
-  card.append(el("div", "forecast-title", "Our prediction"), probabilityBar(p, match, "Our prediction", happened, { big: true }));
-  card.append(verdict(match, p, happened));
-  card.append(el("span", "match-more", match.status === "played" ? "Report and stats →" : "Match preview →"));
+  card.append(probabilityBar(p, match, "Our prediction", happened), verdict(match, p, happened));
   // The whole card links to the match page
   const link = el("a", "match-link");
   link.href = matchUrl(match);

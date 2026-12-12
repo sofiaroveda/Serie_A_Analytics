@@ -9,7 +9,7 @@
   --bg: #f3f2ec; /* warm chalk */
   --surface: #ffffff;
   --surface-2: #f7f6f1;
-  --border: #e1dfd6;
+  --border: #e6e4dc;
   --text: #14171a;
   --text-muted: #5a5f5a;
   --accent: #0d6b44; /* links: pitch green */
@@ -41,8 +41,8 @@
   --zone-releg: #c62828;
 
   --kit-outline: rgba(0, 0, 0, 0.45); /* shirt outlines: dark on light pages */
-  --radius: 14px;
-  --shadow: 0 1px 2px rgba(20, 23, 26, 0.06), 0 4px 14px rgba(20, 23, 26, 0.05);
+  --radius: 12px;
+  --shadow: none; /* flat cards: a hairline border is enough */
   --font: "Barlow", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: "Barlow Condensed", "Barlow", -apple-system, sans-serif;
 }
@@ -377,6 +377,7 @@ main.container { padding-top: 32px; padding-bottom: 64px; } /* breathing room be
 .verdict.bad { color: var(--bad); }
 .verdict.neutral { color: var(--text); }
 .verdict .detail { font-weight: 400; color: var(--text-muted); }
+.verdict .detail::before { content: "· "; }
 
 /* "Compare with bookmakers" panel under each match */
 details.more-info { margin-top: 10px; border-top: 1px dashed var(--border); padding-top: 8px; }
@@ -726,3 +727,30 @@ a.match-link:hover .match { border-color: var(--accent); }
 .upset .match-teams { margin-bottom: 8px; }
 .upset-text { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
 .upset-check { margin-top: 28px; max-width: 720px; }
+
+/* ---------- Cleaner layout (Dec 2026) ---------- */
+
+/* Story so far: three across on wide screens, smaller and quieter cards */
+@media (min-width: 761px) {
+  #talking-points .points { grid-template-columns: repeat(3, 1fr); }
+}
+#talking-points .point { padding: 12px 14px; grid-template-columns: 1fr; gap: 2px; }
+#talking-points .point-icon { display: none; }
+#talking-points .point-headline { font-size: 1.15rem; }
+#talking-points .point-detail { font-size: 0.82rem; }
+
+/* Matches: one short intro line with the colour key, then a two-column grid of compact cards */
+.matchday-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; }
+.matchday-intro .legend { margin: 0; }
+.match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 760px) { .match-grid { grid-template-columns: 1fr; } }
+.match-grid .match-link { display: block; }
+.match-grid .match { margin-bottom: 0; height: 100%; padding: 12px 14px; }
+.match-grid .match-teams { margin-bottom: 10px; gap: 8px; }
+.match-grid .team-name { font-size: 1.1rem; }
+.match-grid .score { font-size: 1.35rem; min-width: 2.6em; padding: 0 6px; }
+.match-grid .kickoff { font-size: 0.95rem; }
+.match-grid .verdict { font-size: 0.85rem; margin-top: 6px; }
+.match-grid .verdict .detail { display: block; } /* the long sentence goes on its own line */
+.match-grid .verdict .detail::before { content: none; }
+.match-grid .verdict .detail::first-letter { text-transform: uppercase; }
