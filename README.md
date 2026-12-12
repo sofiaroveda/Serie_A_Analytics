@@ -37,7 +37,7 @@ It is an analysis project, not a betting product.
 
 ## How it's built
 
-- **Python** (pandas, NumPy, SciPy, pytest): data pipeline, models, evaluation, simulation. 85 tests.
+- **Python** (pandas, NumPy, SciPy, pytest): data pipeline, models, evaluation, simulation. 98 tests.
 - **Website**: plain HTML, CSS and JavaScript, no framework; charts drawn as SVG by hand.
 - **Automation and hosting**: GitHub Actions and GitHub Pages, free tier.
 - The maths, a worked example, the tuning and all results: [docs/model-guide.md](docs/model-guide.md).
